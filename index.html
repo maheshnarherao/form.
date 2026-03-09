@@ -211,8 +211,46 @@
                 font-size: 14px;
             }
         }
+
+
+
+        @media (max-width:768px){
+
+nav{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+nav div{
+    width:45%;      /* 2 boxes in one row */
+    padding:12px 10px;
+    font-size:14px;
+}
+
+}
+
+
+@media (max-width:768px){
+
+nav{
+    display:grid;
+    grid-template-columns: 1fr 1fr; /* 2 column */
+    gap:10px;
+    margin:20px;
+}
+
+nav div{
+    width:100px;
+    padding:12px;
+    font-size:14px;
+}
+
+}
     </style>
 </head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <body>
 
     <header>
@@ -225,12 +263,12 @@
         </div>
     </header>
 
-    <nav>
-        <div onclick="openPage('takrar')">तक्रार</div>
-        <div onclick="openPage('magni')">मागणी</div>
-        <div onclick="openPage('yojna')">योजना</div>
-        <div onclick="openPage('sampark')">संपर्क</div>
-    </nav>
+ <nav>
+    <div>तक्रार</div>
+    <div>मागणी</div>
+    <div>योजना</div>
+    <div>संपर्क</div>
+</nav>
 
     <script>
         function openPage(pageName) {
