@@ -18,6 +18,9 @@
             background-size: cover;
             color: #333;
             animation: fadeIn 1.5s ease-in-out;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
         }
 
         @keyframes fadeIn {
@@ -264,10 +267,10 @@ nav div{
     </header>
 
  <nav>
-    <div>तक्रार</div>
-    <div>मागणी</div>
-    <div>योजना</div>
-    <div>संपर्क</div>
+    <div onclick="openPage('takrar')">तक्रार</div>
+    <div onclick="openPage('magni')">मागणी</div>
+    <div onclick="openPage('yojna')">योजना</div>
+    <div onclick="openPage('sampark')">संपर्क</div>
 </nav>
 
     <script>
